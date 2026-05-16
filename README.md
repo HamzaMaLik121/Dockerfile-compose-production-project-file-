@@ -28,3 +28,5 @@ Install Nginx reverse proxy to make this application available
 
 `sudo apt-get update`
 `sudo apt install nginx`
+
+i took this project from londe shubham i accidently pushed whole project repo link : https://github.com/LondheShubham153/django-notes-app.git
